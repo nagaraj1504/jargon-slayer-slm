@@ -1,0 +1,242 @@
+[
+  {
+    "text": "bhai 100m viscose black chahye rate kya",
+    "gold": {
+      "item": "viscose",
+      "quantity": 100,
+      "unit": "m",
+      "color": "black",
+      "intent": "price_check"
+    },
+    "base_pred": "{\"item\": \"viscose\", \"quantity\": 100, \"unit\": \"m\", \"color\": \"black\", \"intent\": \"price_check\"}",
+    "ft_pred": "{\"item\": \"viscose\", \"quantity\": 100, \"unit\": \"m\", \"color\": \"black\", \"intent\": \"price_check\"}"
+  },
+  {
+    "text": "bhai rayon black available hai 200pcs?",
+    "gold": {
+      "item": "rayon",
+      "quantity": 200,
+      "unit": "pcs",
+      "color": "black",
+      "intent": "availability"
+    },
+    "base_pred": "{\"item\": \"rayon\", \"quantity\": 200, \"unit\": \"pcs\", \"color\": \"black\", \"intent\": \"availability\"}",
+    "ft_pred": "{\"item\": \"rayon\", \"quantity\": 200, \"unit\": \"pcs\", \"color\": \"black\", \"intent\": \"availability\"}"
+  },
+  {
+    "text": "rayon green 1000 ka price kya hai bhai",
+    "gold": {
+      "item": "rayon",
+      "quantity": 1000,
+      "unit": null,
+      "color": "green",
+      "intent": "price_check"
+    },
+    "base_pred": "{\"item\": \"rayon\", \"quantity\": null, \"unit\": null, \"color\": \"green\", \"intent\": \"price_check\"}",
+    "ft_pred": "{\"item\": \"rayon\", \"quantity\": null, \"unit\": null, \"color\": \"green\", \"intent\": \"price_check\"}"
+  },
+  {
+    "text": "linen 50rolls ka price kya hai bhai",
+    "gold": {
+      "item": "linen",
+      "quantity": 50,
+      "unit": "rolls",
+      "color": null,
+      "intent": "price_check"
+    },
+    "base_pred": "{\"item\": \"linen\", \"quantity\": 50, \"unit\": \"rolls\", \"color\": null, \"intent\": \"price_check\"}",
+    "ft_pred": "{\"item\": \"linen\", \"quantity\": 50, \"unit\": \"rolls\", \"color\": null, \"intent\": \"price_check\"}"
+  },
+  {
+    "text": "mujhe 20pcs poly cotton white chahiye kal tak",
+    "gold": {
+      "item": "poly cotton",
+      "quantity": 20,
+      "unit": "pcs",
+      "color": "white",
+      "intent": "order"
+    },
+    "base_pred": "{\"item\": \"poly\", \"quantity\": 20, \"unit\": \"pcs\", \"color\": \"white\", \"intent\": \"order\"}",
+    "ft_pred": "{\"item\": \"poly\", \"quantity\": 20, \"unit\": \"pcs\", \"color\": \"white\", \"intent\": \"order\"}"
+  },
+  {
+    "text": "poly cotton black 100pcs ka price kya hai bhai",
+    "gold": {
+      "item": "poly cotton",
+      "quantity": 100,
+      "unit": "pcs",
+      "color": "black",
+      "intent": "price_check"
+    },
+    "base_pred": "{\"item\": \"poly\", \"quantity\": null, \"unit\": \"pcs\", \"color\": \"black\", \"intent\": \"price_check\"}",
+    "ft_pred": "{\"item\": \"poly\", \"quantity\": null, \"unit\": \"pcs\", \"color\": \"black\", \"intent\": \"price_check\"}"
+  },
+  {
+    "text": "mujhe 20m rayon red chahiye kal tak",
+    "gold": {
+      "item": "rayon",
+      "quantity": 20,
+      "unit": "m",
+      "color": "red",
+      "intent": "order"
+    },
+    "base_pred": "{\"item\": \"rayon\", \"quantity\": 20, \"unit\": \"m\", \"color\": \"red\", \"intent\": \"order\"}",
+    "ft_pred": "{\"item\": \"rayon\", \"quantity\": 20, \"unit\": \"m\", \"color\": \"red\", \"intent\": \"order\"}"
+  },
+  {
+    "text": "viscose 20 ka price kya hai bhai",
+    "gold": {
+      "item": "viscose",
+      "quantity": 20,
+      "unit": null,
+      "color": null,
+      "intent": "price_check"
+    },
+    "base_pred": "{\"item\": \"viscose\", \"quantity\": 20, \"unit\": null, \"color\": null, \"intent\": \"price_check\"}",
+    "ft_pred": "{\"item\": \"viscose\", \"quantity\": 20, \"unit\": null, \"color\": null, \"intent\": \"price_check\"}"
+  },
+  {
+    "text": "viscose yellow 1000pcs ka price kya hai bhai",
+    "gold": {
+      "item": "viscose",
+      "quantity": 1000,
+      "unit": "pcs",
+      "color": "yellow",
+      "intent": "price_check"
+    },
+    "base_pred": "{\"item\": \"viscose\", \"quantity\": 1000, \"unit\": \"pcs\", \"color\": \"yellow\", \"intent\": \"price_check\"}",
+    "ft_pred": "{\"item\": \"viscose\", \"quantity\": 1000, \"unit\": \"pcs\", \"color\": \"yellow\", \"intent\": \"price_check\"}"
+  },
+  {
+    "text": "viscose 1000 ka price kya hai bhai",
+    "gold": {
+      "item": "viscose",
+      "quantity": 1000,
+      "unit": null,
+      "color": null,
+      "intent": "price_check"
+    },
+    "base_pred": "{\"item\": \"viscose\", \"quantity\": 1000, \"unit\": null, \"color\": null, \"intent\": \"price_check\"}",
+    "ft_pred": "{\"item\": \"viscose\", \"quantity\": 1000, \"unit\": null, \"color\": null, \"intent\": \"price_check\"}"
+  },
+  {
+    "text": "mujhe 20 linen red chahiye kal tak",
+    "gold": {
+      "item": "linen",
+      "quantity": 20,
+      "unit": null,
+      "color": "red",
+      "intent": "order"
+    },
+    "base_pred": "{\"item\": \"linen\", \"quantity\": 20, \"unit\": \"\", \"color\": \"red\", \"intent\": \"order\"}",
+    "ft_pred": "{\"item\": \"linen\", \"quantity\": 20, \"unit\": \"\", \"color\": \"red\", \"intent\": \"order\"}"
+  },
+  {
+    "text": "bhai poly cotton black available hai 100?",
+    "gold": {
+      "item": "poly cotton",
+      "quantity": 100,
+      "unit": null,
+      "color": "black",
+      "intent": "availability"
+    },
+    "base_pred": "{\"item\": \"poly\", \"quantity\": null, \"unit\": null, \"color\": \"black\", \"intent\": \"availability\"}",
+    "ft_pred": "{\"item\": \"poly\", \"quantity\": null, \"unit\": null, \"color\": \"black\", \"intent\": \"availability\"}"
+  },
+  {
+    "text": "mujhe 20pcs linen white chahiye kal tak",
+    "gold": {
+      "item": "linen",
+      "quantity": 20,
+      "unit": "pcs",
+      "color": "white",
+      "intent": "order"
+    },
+    "base_pred": "{\"item\": \"linen\", \"quantity\": 20, \"unit\": \"pcs\", \"color\": \"white\", \"intent\": \"order\"}",
+    "ft_pred": "{\"item\": \"linen\", \"quantity\": 20, \"unit\": \"pcs\", \"color\": \"white\", \"intent\": \"order\"}"
+  },
+  {
+    "text": "bhai linen green available hai 100?",
+    "gold": {
+      "item": "linen",
+      "quantity": 100,
+      "unit": null,
+      "color": "green",
+      "intent": "availability"
+    },
+    "base_pred": "{\"item\": \"linen\", \"quantity\": 100, \"unit\": null, \"color\": \"green\", \"intent\": \"availability\"}",
+    "ft_pred": "{\"item\": \"linen\", \"quantity\": 100, \"unit\": null, \"color\": \"green\", \"intent\": \"availability\"}"
+  },
+  {
+    "text": "mujhe 20kg viscose chahiye kal tak",
+    "gold": {
+      "item": "viscose",
+      "quantity": 20,
+      "unit": "kg",
+      "color": null,
+      "intent": "order"
+    },
+    "base_pred": "{\"item\": \"viscose\", \"quantity\": 20, \"unit\": \"kg\", \"color\": null, \"intent\": \"order\"}",
+    "ft_pred": "{\"item\": \"viscose\", \"quantity\": 20, \"unit\": \"kg\", \"color\": null, \"intent\": \"order\"}"
+  },
+  {
+    "text": "bhai 50kg silk yellow chahye rate kya",
+    "gold": {
+      "item": "silk",
+      "quantity": 50,
+      "unit": "kg",
+      "color": "yellow",
+      "intent": "price_check"
+    },
+    "base_pred": "{\"item\": \"silk\", \"quantity\": 50, \"unit\": \"kg\", \"color\": \"yellow\", \"intent\": \"price_check\"}",
+    "ft_pred": "{\"item\": \"silk\", \"quantity\": 50, \"unit\": \"kg\", \"color\": \"yellow\", \"intent\": \"price_check\"}"
+  },
+  {
+    "text": "cotton 1000 ka price kya hai bhai",
+    "gold": {
+      "item": "cotton",
+      "quantity": 1000,
+      "unit": null,
+      "color": null,
+      "intent": "price_check"
+    },
+    "base_pred": "{\"item\": \"cotton\", \"quantity\": 1000, \"unit\": null, \"color\": null, \"intent\": \"price_check\"}",
+    "ft_pred": "{\"item\": \"cotton\", \"quantity\": 1000, \"unit\": null, \"color\": null, \"intent\": \"price_check\"}"
+  },
+  {
+    "text": "mujhe 100 denim blue chahiye kal tak",
+    "gold": {
+      "item": "denim",
+      "quantity": 100,
+      "unit": null,
+      "color": "blue",
+      "intent": "order"
+    },
+    "base_pred": "{\"item\": \"denim\", \"quantity\": 100, \"unit\": null, \"color\": \"blue\", \"intent\": \"order\"}",
+    "ft_pred": "{\"item\": \"denim\", \"quantity\": 100, \"unit\": null, \"color\": \"blue\", \"intent\": \"order\"}"
+  },
+  {
+    "text": "bhai rayon white available hai 200rolls?",
+    "gold": {
+      "item": "rayon",
+      "quantity": 200,
+      "unit": "rolls",
+      "color": "white",
+      "intent": "availability"
+    },
+    "base_pred": "{\"item\": \"rayon\", \"quantity\": 200, \"unit\": \"rolls\", \"color\": \"white\", \"intent\": \"availability\"}",
+    "ft_pred": "{\"item\": \"rayon\", \"quantity\": 200, \"unit\": \"rolls\", \"color\": \"white\", \"intent\": \"availability\"}"
+  },
+  {
+    "text": "cotton black 500kg ka price kya hai bhai",
+    "gold": {
+      "item": "cotton",
+      "quantity": 500,
+      "unit": "kg",
+      "color": "black",
+      "intent": "price_check"
+    },
+    "base_pred": "{\"item\": \"cotton\", \"quantity\": 500, \"unit\": \"kg\", \"color\": \"black\", \"intent\": \"price_check\"}",
+    "ft_pred": "{\"item\": \"cotton\", \"quantity\": 500, \"unit\": \"kg\", \"color\": \"black\", \"intent\": \"price_check\"}"
+  }
+]
