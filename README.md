@@ -39,7 +39,14 @@
 - `reports/`: Two-page evaluation report (PDF).
 - `jargon-lora/`: Trained LoRA adapter checkpoint.
 
-## AI Assistance & Guidelines
+### How to run this model on your machine
+1. Clone the repository: `git clone https://github.com/nagaraj1504/jargon-slayer-slm.git`
+2. Install the dependencies: `pip install -r requirements.txt`
+3. Run the demo script: `python src/demo.py`
+   *(This will automatically download the Qwen base model, load the LoRA adapter from `jargon-lora/`, and run a test inference.)*
+4. To run the full evaluation on the 20 test cases: `python src/infer.py`
+
+### AI Assistance & Guidelines
 
 - **Tool Used:** ChatGPT (for drafting training boilerplate).
 - **Code AI Helped Write:** The initial boilerplate for the Hugging Face `Trainer` loop and the `SFTTrainer` setup in `src/train.py`.
