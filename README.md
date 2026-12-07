@@ -23,7 +23,7 @@ Small language model that turns noisy Hinglish WhatsApp messages into JSON recor
 
 ### Evaluation
 - Exact match, n=20 unseen test messages
-- Base: __% | Fine-tuned: __%
+- Base: 75% | Fine-tuned: 75%
 - Raw predictions: `data/predictions.json`
 - Remaining errors: (fill in)
 
